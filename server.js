@@ -56,5 +56,5 @@ app.get("/api/status", (req, res) => {
 // BUG 1: Missing app.listen(PORT, ...) — running `npm start` exits immediately!
 
 app.listen(PORT, () => {
-  console.log(`Server is running on port ${PORT}`);
+  console.log(`Server is running on http://localhost:${PORT}`);
 });
