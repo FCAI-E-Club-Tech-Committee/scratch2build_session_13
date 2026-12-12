@@ -32,12 +32,25 @@ const upcomingEvents = [
 ];
 
 // BUG 2: Registered as POST and returns plain text instead of GET + structured JSON
-app.post("/api/events", (req, res) => {
-  res.send("Events endpoint placeholder");
+app.get("/api/events", (req, res) => {
+  res.status(200).json({
+    status: "success",
+    count: upcomingEvents.length,
+    events: upcomingEvents
+  });
 });
 
 // TODO 3: Implement GET /api/status returning status 200 and JSON:
 // { server: "online", cohort: "Scratch2Build", timestamp: new Date().toISOString() }
-
+app.get("/api/status", (req, res) => {
+  res.status(200).json({
+    server: "online",
+    cohort: "Scratch2Build",
+    timestamp: new Date().toISOString(),
+  });
+});
 
 // BUG 1: Missing app.listen(PORT, ...) — running `npm start` exits immediately!
+app.listen(PORT, () => {
+  console.log(`Server running at http://localhost:${PORT}`);
+});
