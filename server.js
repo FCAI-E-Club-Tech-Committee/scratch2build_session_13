@@ -39,5 +39,4 @@ app.post("/api/events", (req, res) => {
 // TODO 3: Implement GET /api/status returning status 200 and JSON:
 // { server: "online", cohort: "Scratch2Build", timestamp: new Date().toISOString() }
 
-
 // BUG 1: Missing app.listen(PORT, ...) — running `npm start` exits immediately!

@@ -1,10 +1,15 @@
 {
   "name": "scratch2build-session-13-minitask",
   "version": "1.0.0",
-  "description": "Session 13 Diagnostic Mini-Task: Express.js JSON Endpoint & Middleware Diagnostic",
-  "main": "server.js",
+  "description": "Week 7 Session 13 Live Code Demos — Node.js, Express, Middleware & File JSON Persistence",
+  "type": "module",
   "scripts": {
-    "start": "node server.js"
+    "demo1": "node 01-node-runtime-and-http/01-runtime-check.js",
+    "demo1.5": "node 01-node-runtime-and-http/02-raw-http-vs-express.js",
+    "demo2": "node 02-express-routing-middleware/server.js",
+    "demo3": "node 04-modular-controllers-persistence/server.js",
+    "minitask": "node 03-minitask-solution/server.js",
+    "capstone": "node 05-capstone-backend-blueprint/server.js"
   },
   "dependencies": {
     "express": "^4.21.2"

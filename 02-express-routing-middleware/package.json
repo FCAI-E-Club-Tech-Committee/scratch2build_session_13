@@ -1,0 +1,14 @@
+{
+  "name": "w7-demo-02-express-routing-middleware",
+  "version": "1.0.0",
+  "description": "Demo 2: Express Routing, Custom Middleware & express.json()",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
